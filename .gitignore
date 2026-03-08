@@ -1,0 +1,4 @@
+.env 
+*.sqlite3 
+.appbuilder/ 
+.DS_Store 
